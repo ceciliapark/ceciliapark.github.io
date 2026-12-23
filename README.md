@@ -10,6 +10,7 @@ Edit `_config.yml` (title, position, profile_bio, optional email, google_scholar
 - `research.md`: Research
 - `publications.md`: Publications
 - `cv.md`: CV
+- `clinical.md`: Clinical Practice
 
 ## Publish a post
 Create a file named `_posts/YYYY-MM-DD-short-title.md`. Start on line one (no blank line):
