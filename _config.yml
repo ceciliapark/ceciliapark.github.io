@@ -1,13 +1,33 @@
-
 remote_theme: yaoyao-liu/minimal-light
 
 plugins:
   - jekyll-remote-theme
 
-title: So-hyeon Park
-position: KMD, PhD
-description: Personal Academic Website
+title: So-hyeon Park, KMD, PhD
+position: Clinician & Researcher
+description: Clinical research in sleep medicine and mental health.
 github_link: https://github.com/parkpark3
 
 auto_dark_mode: true
 font: "Sans Serif"
+
+url: https://parkpark3.github.io
+baseurl: /sohyeon.park
+avatar: /assets/img/profile.webp
+profile_bio: Board-certified specialist in Korean medicine neuropsychiatry.
+enable_footnote: true
+lang: en
+timezone: Asia/Seoul
+permalink: /notes/:year/:month/:day/:title.html
+defaults:
+  - scope:
+      path: ""
+      type: posts
+    values:
+      layout: post
+blog_categories:
+  - Sleep Medicine
+  - Mental Health
+  - Statistics & R
+  - Research Methods
+  - Research Notes
