@@ -1,20 +1,12 @@
 remote_theme: yaoyao-liu/minimal-light
-
 plugins:
   - jekyll-remote-theme
-
-title: So-hyeon Park, KMD, PhD
-position: Clinician & Researcher
 description: Clinical research in sleep medicine and mental health.
-github_link: https://github.com/ceciliapark
-
 auto_dark_mode: true
-font: "Sans Serif"
-
+font: Sans Serif
 url: https://ceciliapark.github.io
 baseurl: ""
 avatar: /assets/img/profile.webp
-profile_bio: Board-certified specialist in Korean medicine neuropsychiatry.
 enable_footnote: true
 lang: en
 timezone: Asia/Seoul
@@ -31,9 +23,11 @@ blog_categories:
   - Statistics & R
   - Research Methods
   - Research Notes
-
-# Professional profiles
+title: Cecilia (So-hyeon) Park, KMD, PhD
+position: Clinician & Researcher
+profile_bio: Board-certified specialist in Korean medicine neuropsychiatry.
 orcid: https://orcid.org/0000-0003-3374-6389
-linkedin: https://www.linkedin.com/in/parksohyeon/
 naver_blog: https://blog.naver.com/parksohyeon__
-google_scholar: "https://scholar.google.com/citations?view_op=list_works&hl=ko&user=l_uof40AAAAJ"
+google_scholar: https://scholar.google.com/citations?view_op=list_works&hl=ko&user=l_uof40AAAAJ
+linkedin: https://www.linkedin.com/in/parksohyeon/
+github_link: https://github.com/ceciliapark
