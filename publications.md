@@ -8,4 +8,4 @@ permalink: /publications.html
 
 A verified bibliography with journal links will be added here.
 
-[Research overview]({{ '/research.html' | relative_url }})
+[Research overview](research.html)

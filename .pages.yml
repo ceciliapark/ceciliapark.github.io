@@ -1,0 +1,134 @@
+# Visual editor configuration for Pages CMS.
+media:
+  input: assets/uploads
+  output: /sohyeon.park/assets/uploads
+  categories: [image]
+  extensions: [jpg, jpeg, png, webp, gif]
+  rename: safe
+  maxsize: 5MB
+
+settings:
+  content:
+    merge: true
+
+content:
+  - name: posts
+    label: Blog Posts
+    type: collection
+    path: _posts
+    subfolders: false
+    filename:
+      template: '{year}-{month}-{day}-{primary}.md'
+      field: create
+    view:
+      primary: title
+      fields: [title, categories]
+      sort: [title]
+      search: [title]
+    fields:
+      - name: title
+        label: Post title
+        type: string
+        required: true
+      - name: categories
+        label: Categories
+        type: select
+        required: true
+        options:
+          multiple: true
+          values:
+            - Sleep Medicine
+            - Mental Health
+            - Statistics & R
+            - Research Methods
+            - Research Notes
+      - name: body
+        label: Post content
+        type: rich-text
+        options:
+          format: markdown
+  - name: about
+    label: About
+    type: file
+    path: index.md
+    operations: false
+    fields:
+      - name: body
+        label: Page content
+        type: rich-text
+        options:
+          format: markdown
+  - name: research
+    label: Research
+    type: file
+    path: research.md
+    operations: false
+    fields:
+      - name: body
+        label: Page content
+        type: rich-text
+        options:
+          format: markdown
+  - name: publications
+    label: Publications
+    type: file
+    path: publications.md
+    operations: false
+    fields:
+      - name: body
+        label: Page content
+        type: rich-text
+        options:
+          format: markdown
+  - name: cv
+    label: CV
+    type: file
+    path: cv.md
+    operations: false
+    fields:
+      - name: body
+        label: Page content
+        type: rich-text
+        options:
+          format: markdown
+  - name: clinical
+    label: Clinical Practice
+    type: file
+    path: clinical.md
+    operations: false
+    fields:
+      - name: body
+        label: Page content
+        type: rich-text
+        options:
+          format: markdown
+  - name: profile
+    label: Profile and Social Links
+    type: file
+    path: _config.yml
+    operations: false
+    fields:
+      - name: title
+        label: Name and credentials
+        type: string
+      - name: position
+        label: Professional title
+        type: string
+      - name: profile_bio
+        label: Short biography
+        type: text
+      - name: orcid
+        label: ORCID URL
+        type: string
+      - name: naver_blog
+        label: Naver Blog URL
+        type: string
+      - name: google_scholar
+        label: Google Scholar URL
+        type: string
+      - name: linkedin
+        label: LinkedIn URL
+        type: string
+      - name: github_link
+        label: GitHub URL
+        type: string
