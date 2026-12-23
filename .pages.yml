@@ -1,7 +1,7 @@
 # Visual editor configuration for Pages CMS.
 media:
   input: assets/uploads
-  output: /sohyeon.park/assets/uploads
+  output: /assets/uploads
   categories: [image]
   extensions: [jpg, jpeg, png, webp, gif]
   rename: safe

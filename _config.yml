@@ -6,13 +6,13 @@ plugins:
 title: So-hyeon Park, KMD, PhD
 position: Clinician & Researcher
 description: Clinical research in sleep medicine and mental health.
-github_link: https://github.com/parkpark3
+github_link: https://github.com/ceciliapark
 
 auto_dark_mode: true
 font: "Sans Serif"
 
-url: https://parkpark3.github.io
-baseurl: /sohyeon.park
+url: https://ceciliapark.github.io
+baseurl: ""
 avatar: /assets/img/profile.webp
 profile_bio: Board-certified specialist in Korean medicine neuropsychiatry.
 enable_footnote: true

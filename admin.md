@@ -8,7 +8,7 @@ permalink: /admin/
 
 [Open Pages CMS](https://app.pagescms.org/)
 
-Sign in with GitHub and connect the `parkpark3/sohyeon.park` repository on the `main` branch.
+Sign in with GitHub and connect the `ceciliapark/ceciliapark.github.io` repository on the `main` branch.
 
 - **Blog Posts** — write and edit posts, select categories, and insert images.
 - **About, Research, Publications, CV, Clinical Practice** — edit the page content.

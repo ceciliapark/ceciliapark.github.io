@@ -28,4 +28,4 @@ Theme: Minimal Light (CC0), by Yaoyao Liu, with custom profile navigation.
 
 ## Visual editor (Pages CMS)
 
-Open [Pages CMS](https://app.pagescms.org/) and sign in with GitHub. Install its GitHub App with access to **only** this repository, then select `parkpark3/sohyeon.park` on the `main` branch. The root `.pages.yml` configures page and blog editing, categories, image uploads and profile links. Each saved change creates a commit; GitHub Pages publishes the result. Use an English filename slug if needed. The repository is public, so unpublished or confidential content should not be saved here.
+Open [Pages CMS](https://app.pagescms.org/) and sign in with GitHub. Install its GitHub App with access to **only** this repository, then select `ceciliapark/ceciliapark.github.io` on the `main` branch. The root `.pages.yml` configures page and blog editing, categories, image uploads and profile links. Each saved change creates a commit; GitHub Pages publishes the result. Use an English filename slug if needed. The repository is public, so unpublished or confidential content should not be saved here.
