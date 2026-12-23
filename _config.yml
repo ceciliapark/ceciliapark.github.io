@@ -1,0 +1,13 @@
+
+remote_theme: yaoyao-liu/minimal-light
+
+plugins:
+  - jekyll-remote-theme
+
+title: So-hyeon Park
+position: KMD, PhD
+description: Personal Academic Website
+github_link: https://github.com/parkpark3
+
+auto_dark_mode: true
+font: "Sans Serif"
