@@ -69,45 +69,38 @@
 
         <br>
         <br>
-        <div class="social-icons">
-        {% if site.google_scholar %}
-        <a href="{{ site.google_scholar }}">
-          <i class="ai ai-google-scholar"></i>
-        </a>  
-        {% endif %}
-
-        {% if site.cv_link %}
-        <a href="{{ site.cv_link }}">
-          <i class="ai ai-cv"></i>
-        </a>
-        {% endif %}
-
-        {% if site.github_link %}
-        <a href="{{ site.github_link }}">
-          <i class="fab fa-github"></i>
-        </a>
-        {% endif %}
-
-        {% if site.linkedin %}
-        <a href="{{ site.linkedin }}">
-          <i class="fab fa-linkedin"></i>
-        </a>
-        {% endif %}
-
-        {% if site.twitter %}
-        <a href="{{ site.twitter }}">
-          <i class="fab fa-x-twitter"></i>
-        </a>
-        {% endif %}
+        <div class="social-icons profile-links" aria-label="Professional profiles">
+          {% if site.orcid %}
+          <a href="{{ site.orcid | escape }}" title="ORCID" aria-label="ORCID"><i class="fab fa-orcid" aria-hidden="true"></i></a>
+          {% endif %}
+          {% if site.naver_blog %}
+          <a href="{{ site.naver_blog | escape }}" title="Naver Blog" aria-label="Naver Blog"><span class="naver-icon" aria-hidden="true">N</span></a>
+          {% endif %}
+          {% if site.google_scholar %}
+          <a href="{{ site.google_scholar | escape }}" title="Google Scholar" aria-label="Google Scholar"><i class="ai ai-google-scholar" aria-hidden="true"></i></a>
+          {% endif %}
+          {% if site.linkedin %}
+          <a href="{{ site.linkedin | escape }}" title="LinkedIn" aria-label="LinkedIn"><i class="fab fa-linkedin" aria-hidden="true"></i></a>
+          {% endif %}
+          {% if site.github_link %}
+          <a href="{{ site.github_link | escape }}" title="GitHub" aria-label="GitHub"><i class="fab fa-github" aria-hidden="true"></i></a>
+          {% endif %}
+          {% if site.cv_link %}
+          <a href="{{ site.cv_link | relative_url }}" title="CV" aria-label="CV"><i class="ai ai-cv" aria-hidden="true"></i></a>
+          {% endif %}
         </div>
         <br>
 
+      </header>
+      <section>
         <nav class="profile-nav" aria-label="Main navigation">
+          <div class="main-nav">
           <a href="{{ '/' | relative_url }}"{% if page.url == '/' %} aria-current="page"{% endif %}>About</a>
           <a href="{{ '/research.html' | relative_url }}"{% if page.url == '/research.html' %} aria-current="page"{% endif %}>Research</a>
           <a href="{{ '/publications.html' | relative_url }}"{% if page.url == '/publications.html' %} aria-current="page"{% endif %}>Publications</a>
           <a href="{{ '/cv.html' | relative_url }}"{% if page.url == '/cv.html' %} aria-current="page"{% endif %}>CV</a>
           <a href="{{ '/blog.html' | relative_url }}"{% if page.url == '/blog.html' %} aria-current="page"{% endif %}>Blog</a>
+          </div>
           <div class="category-nav">
             {% for category in site.blog_categories %}
             <a href="{{ '/blog.html' | relative_url }}#{{ category | slugify }}">{{ category }}</a>
@@ -119,8 +112,6 @@
             {% endfor %}
           </div>
         </nav>
-      </header>
-      <section>
 
       {{ content }}
 
