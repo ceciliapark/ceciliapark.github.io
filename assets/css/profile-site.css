@@ -30,3 +30,12 @@ header .profile-bio { font-size: .88rem; line-height: 1.45; margin: 8px auto 0; 
 .empty-category { font-size: .9rem; opacity: .72; }
 @media (min-width: 961px) { header { max-height: 100vh; overflow-y: auto; box-sizing: border-box; padding-top: 2.4em; padding-bottom: 18px; } section { padding-top: 2.4em; } }
 @media (max-width: 960px) { .profile-nav { text-align: center; margin: 0 auto 22px; padding-bottom: 14px; } .main-nav { justify-content: center; gap: 4px 6px; } .blog-menu[open] { flex-basis: 100%; text-align: center; } .blog-menu[open] .category-nav { position: static; margin: 5px auto 0; width: min(190px, 85vw); } header .image.avatar img { width: 105px; height: 130px; } }
+
+.analytics-consent[hidden] { display: none !important; }
+.analytics-consent { position: fixed; right: 18px; bottom: 18px; z-index: 100; box-sizing: border-box; width: min(330px, calc(100vw - 36px)); background: #fff; color: #333; border: 1px solid #c9cdd3; border-radius: 9px; padding: 15px; box-shadow: 0 5px 20px #0002; font-size: .86rem; }
+.analytics-consent p { margin: 0 0 8px; }
+.analytics-actions { display: flex; justify-content: flex-end; flex-wrap: wrap; gap: 7px; }
+.analytics-actions button { border: 1px solid #75818e; border-radius: 5px; background: transparent; color: inherit; cursor: pointer; padding: 6px 11px; font: inherit; }
+.analytics-actions button:hover { background: #80808018; }
+.analytics-settings { padding: 0; border: 0; background: transparent; color: inherit; text-decoration: underline; font: inherit; cursor: pointer; }
+@media(prefers-color-scheme: dark) { .analytics-consent { background: #202124; color: #e5e7eb; border-color: #53585e; } .analytics-consent a { color: #8bc4ef; } }
