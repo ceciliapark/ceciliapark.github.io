@@ -3,7 +3,6 @@ layout: homepage
 title: CV
 permalink: /cv.html
 ---
-
 # Curriculum Vitae
 
 ## Education and qualifications
@@ -18,7 +17,7 @@ permalink: /cv.html
 - **Principal Investigator**, nationwide study of mental health and working conditions among Korean medicine trainees, December 2025–present
 - **Clinical Researcher and Resident**, Department of Neuropsychiatry, Pusan National University Korean Medicine Hospital, 2023–2026
 - **Medical Intern**, Pusan National University Korean Medicine Hospital, 2022–2023
-- **Undergraduate Researcher & Research Assistant**, Department of Pharmacology, Pusan National University, 2018–2022
+- **Undergraduate Researcher &amp; Research Assistant**, Department of Pharmacology, Pusan National University, 2018–2022
 - **External Undergraduate Research Assistant**, UCLA BioGames project, 2015
 
 ## Honors and awards
@@ -38,7 +37,7 @@ permalink: /cv.html
 ## Scientific communication and professional service
 
 - Ad hoc Reviewer, *International Journal of General Medicine*, December 2026
-- Editorial Board Member, *On Board*, Korean Medicine Information Cooperative, September 2026–present
+- Editorial Board Member, *On Board*, Korean Medicine Information Cooperative, Jun 2026–present
 - NCKM Research Fellows Program, September–December 2026
 - Director of Internal Affairs, Korean Medicine Resident Intern Association, October 2024–October 2025
 - Undergraduate Science Communicator and team lead, KIOM Talk-Talk, 2021
@@ -48,4 +47,4 @@ permalink: /cv.html
 
 Clinical trial design and implementation; longitudinal analysis in R; clinical data validation; actigraphy; home sleep apnea testing; quantitative EEG; heart rate variability; systematic reviews and GRADE.
 
-[Research projects]({{ '/research.html' | relative_url }}) · [Publications]({{ '/publications.html' | relative_url }}) · [Activities and media]({{ '/activities.html' | relative_url }})
+\[Research projects\]({{ '/research.html' | relative\_url }}) · \[Publications\]({{ '/publications.html' | relative\_url }}) · \[Activities and media\]({{ '/activities.html' | relative\_url }})
