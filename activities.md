@@ -12,7 +12,7 @@ Selected professional activities, awards, public engagement, and media coverage.
 
 ### Science communication — NCKM Research Fellows
 
-**Grand Prize for Excellence in Scientific Communication** | National Institute for Korean Medicine Development (NIKOM)
+**Grand Prize for Excellence in Scientific Communication** — National Institute for Korean Medicine Development (NIKOM)
 
 Wrote accessible articles introducing research findings through the National Clearinghouse for Korean Medicine (NCKM). Selected for the top content award in December 2026.
 
@@ -40,7 +40,7 @@ Led a hands-on clinical skills session at the Basic Clinical Skills in Korean Me
 
 ### Patient safety recognition
 
-**Outstanding Staff Recognition for Patient Identification, Q3 2022** | Pusan National University Korean Medicine Hospital
+**Outstanding Staff Recognition for Patient Identification, Q3 2022** — Pusan National University Korean Medicine Hospital
 
 Recognized for patient identification practices during my medical internship.
 
