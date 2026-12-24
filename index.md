@@ -18,3 +18,14 @@ I am interested in integrating clinical assessments, wearable data, and longitud
 - Wearable and physiological measurements
 - Longitudinal data analysis
 - Individual differences in treatment response
+
+
+## Selected highlights
+
+- 2026 — Grand Prize for Excellence in Scientific Communication, NCKM Research Fellows Program
+- 2026 — Co-first author of a pilot randomized trial in *Nature and Science of Sleep*
+- 2025 — Clinical skills instructor, home-based care workshop
+- 2022 — Outstanding Staff Recognition for Patient Identification, Pusan National University Korean Medicine Hospital
+- 2021 — Grand Prize, KIOM Talk-Talk Undergraduate Communicator Program (team award)
+
+[Activities, awards and media coverage]({{ '/activities.html' | relative_url }})
