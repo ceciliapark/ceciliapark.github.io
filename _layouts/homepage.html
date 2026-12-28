@@ -36,7 +36,7 @@
     <link rel="stylesheet" href="{{ '/assets/css/publications-no-dark-mode.css' | relative_url }}">
     {% endif %}
 
-    <link rel="stylesheet" href="{{ '/assets/css/profile-site.css' | relative_url }}?v=13">
+    <link rel="stylesheet" href="{{ '/assets/css/profile-site.css' | relative_url }}?v=14">
   </head>
   <body>
     <div class="wrapper">
@@ -123,6 +123,7 @@
       {% else %}
       {{ content }}
       {% endif %}
+      {% include page-extras.html %}
 
       <br>
 

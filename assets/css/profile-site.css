@@ -116,3 +116,12 @@ header .profile-bio { font-size: .88rem; line-height: 1.45; margin: 8px auto 0; 
 .cv-download-link { display: inline-flex; align-items: center; gap: .45rem; border: 1px solid currentColor; border-radius: .35rem; padding: .45rem .75rem; font-weight: 600; line-height: 1.35; }
 .cv-download-link:hover { background: rgba(127,127,127,.12); text-decoration: none; }
 .cv-download-date { font-size: .83em; opacity: .78; font-variant-numeric: tabular-nums; }
+
+/* Optional downloads and external links from the Pages CMS form. */
+.page-extras { border-top: 1px solid rgba(127,127,127,.3); margin: 1.8rem 0 1rem; padding-top: .95rem; }
+.page-extras h2 { margin: 0 0 .6rem; font-size: 1.2rem; }
+.attachment-list { padding: 0; list-style: none; }
+.attachment-list li { margin-bottom: .5rem; }
+.attachment-list a { display: inline-flex; align-items: baseline; gap: .45rem; padding: .38rem .65rem; border: 1px solid rgba(127,127,127,.4); border-radius: .35rem; overflow-wrap: anywhere; max-width: 100%; box-sizing: border-box; }
+.attachment-list a:hover { background: rgba(127,127,127,.1); }
+.related-link-list { margin-bottom: 0; }

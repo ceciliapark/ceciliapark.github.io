@@ -1,0 +1,28 @@
+{% if page.attachments and page.attachments.size > 0 %}
+<div class="page-extras">
+  <h2>Attachments</h2>
+  <ul class="attachment-list">
+  {% for attachment in page.attachments %}
+    {% if attachment and attachment != empty %}
+      {% assign filename = attachment | split: "/" | last %}
+      <li><a href="{{ attachment | relative_url | escape }}" download><i class="fas fa-file-download" aria-hidden="true"></i> {{ filename | escape }}</a></li>
+    {% endif %}
+  {% endfor %}
+  </ul>
+</div>
+{% endif %}
+{% if page.related_links and page.related_links.size > 0 %}
+<div class="page-extras">
+  <h2>Related links</h2>
+  <ul class="related-link-list">
+  {% for link in page.related_links %}
+    {% assign url = link.url | strip %}
+    {% assign https_prefix = url | slice: 0, 8 %}
+    {% assign http_prefix = url | slice: 0, 7 %}
+    {% if https_prefix == "https://" or http_prefix == "http://" %}
+      <li><a href="{{ url | escape }}">{{ link.label | default: url | escape }}</a></li>
+    {% endif %}
+  {% endfor %}
+  </ul>
+</div>
+{% endif %}

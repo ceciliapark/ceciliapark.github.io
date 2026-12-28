@@ -9,10 +9,10 @@ media:
     rename: safe
     maxsize: 5MB
   - name: documents
-    label: CV documents
+    label: Documents and attachments
     input: assets/documents
     output: /assets/documents
-    extensions: [pdf]
+    extensions: [pdf, docx, pptx, xlsx, txt, csv, zip]
     rename: safe
     maxsize: 10MB
 
@@ -56,6 +56,40 @@ content:
         type: rich-text
         options:
           format: markdown
+          media: images
+          preserve:
+            - { start: '{{', end: '}}' }
+            - { start: '{%', end: '%}' }
+          snippets:
+            - label: Reference
+              source: |
+                **Reference:** [Article or resource title](https://doi.org/)
+      - name: attachments
+        label: Attachments (optional)
+        description: Upload or select files to display as downloads below the page. All uploaded files are public; do not upload confidential or patient-identifiable materials.
+        type: file
+        options:
+          media: documents
+          multiple: true
+          extensions: [pdf, docx, pptx, xlsx, txt, csv, zip]
+          maxsize: 10MB
+      - name: related_links
+        label: Related links (optional)
+        description: Add labeled links without writing Markdown.
+        type: object
+        list:
+          collapsible:
+            collapsed: true
+            summary: "{label}"
+        fields:
+          - name: label
+            label: Link text
+            type: string
+            required: true
+          - name: url
+            label: Link URL
+            type: string
+            required: true
   - name: about
     label: About
     type: file
@@ -67,6 +101,36 @@ content:
         type: rich-text
         options:
           format: markdown
+          media: images
+          preserve:
+            - { start: '{{', end: '}}' }
+            - { start: '{%', end: '%}' }
+      - name: attachments
+        label: Attachments (optional)
+        description: Upload or select files to display as downloads below the page. All uploaded files are public; do not upload confidential or patient-identifiable materials.
+        type: file
+        options:
+          media: documents
+          multiple: true
+          extensions: [pdf, docx, pptx, xlsx, txt, csv, zip]
+          maxsize: 10MB
+      - name: related_links
+        label: Related links (optional)
+        description: Add labeled links without writing Markdown.
+        type: object
+        list:
+          collapsible:
+            collapsed: true
+            summary: "{label}"
+        fields:
+          - name: label
+            label: Link text
+            type: string
+            required: true
+          - name: url
+            label: Link URL
+            type: string
+            required: true
   - name: research
     label: Research
     type: file
@@ -78,6 +142,36 @@ content:
         type: rich-text
         options:
           format: markdown
+          media: images
+          preserve:
+            - { start: '{{', end: '}}' }
+            - { start: '{%', end: '%}' }
+      - name: attachments
+        label: Attachments (optional)
+        description: Upload or select files to display as downloads below the page. All uploaded files are public; do not upload confidential or patient-identifiable materials.
+        type: file
+        options:
+          media: documents
+          multiple: true
+          extensions: [pdf, docx, pptx, xlsx, txt, csv, zip]
+          maxsize: 10MB
+      - name: related_links
+        label: Related links (optional)
+        description: Add labeled links without writing Markdown.
+        type: object
+        list:
+          collapsible:
+            collapsed: true
+            summary: "{label}"
+        fields:
+          - name: label
+            label: Link text
+            type: string
+            required: true
+          - name: url
+            label: Link URL
+            type: string
+            required: true
   - name: publications
     label: Publications
     type: file
@@ -89,6 +183,36 @@ content:
         type: rich-text
         options:
           format: markdown
+          media: images
+          preserve:
+            - { start: '{{', end: '}}' }
+            - { start: '{%', end: '%}' }
+      - name: attachments
+        label: Attachments (optional)
+        description: Upload or select files to display as downloads below the page. All uploaded files are public; do not upload confidential or patient-identifiable materials.
+        type: file
+        options:
+          media: documents
+          multiple: true
+          extensions: [pdf, docx, pptx, xlsx, txt, csv, zip]
+          maxsize: 10MB
+      - name: related_links
+        label: Related links (optional)
+        description: Add labeled links without writing Markdown.
+        type: object
+        list:
+          collapsible:
+            collapsed: true
+            summary: "{label}"
+        fields:
+          - name: label
+            label: Link text
+            type: string
+            required: true
+          - name: url
+            label: Link URL
+            type: string
+            required: true
   - name: cv
     label: CV
     type: file
@@ -232,6 +356,36 @@ content:
         type: rich-text
         options:
           format: markdown
+          media: images
+          preserve:
+            - { start: '{{', end: '}}' }
+            - { start: '{%', end: '%}' }
+      - name: attachments
+        label: Attachments (optional)
+        description: Upload or select files to display as downloads below the page. All uploaded files are public; do not upload confidential or patient-identifiable materials.
+        type: file
+        options:
+          media: documents
+          multiple: true
+          extensions: [pdf, docx, pptx, xlsx, txt, csv, zip]
+          maxsize: 10MB
+      - name: related_links
+        label: Related links (optional)
+        description: Add labeled links without writing Markdown.
+        type: object
+        list:
+          collapsible:
+            collapsed: true
+            summary: "{label}"
+        fields:
+          - name: label
+            label: Link text
+            type: string
+            required: true
+          - name: url
+            label: Link URL
+            type: string
+            required: true
   - name: activities
     label: Activities & Media
     type: file
@@ -244,9 +398,44 @@ content:
         type: rich-text
         options:
           format: markdown
+          media: images
           preserve:
             - { start: '{{', end: '}}' }
             - { start: '{%', end: '%}' }
+          snippets:
+            - label: New activity
+              source: |
+                ## Year
+
+                ### Activity title
+
+                Activity description.
+      - name: attachments
+        label: Attachments (optional)
+        description: Upload or select files to display as downloads below the page. All uploaded files are public; do not upload confidential or patient-identifiable materials.
+        type: file
+        options:
+          media: documents
+          multiple: true
+          extensions: [pdf, docx, pptx, xlsx, txt, csv, zip]
+          maxsize: 10MB
+      - name: related_links
+        label: Related links (optional)
+        description: Add labeled links without writing Markdown.
+        type: object
+        list:
+          collapsible:
+            collapsed: true
+            summary: "{label}"
+        fields:
+          - name: label
+            label: Link text
+            type: string
+            required: true
+          - name: url
+            label: Link URL
+            type: string
+            required: true
   - name: profile
     label: Profile and Social Links
     type: file
