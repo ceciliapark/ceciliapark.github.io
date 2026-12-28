@@ -34,6 +34,9 @@ layout: homepage
           {% if entry.institution and entry.institution != empty %}
           <span class="career-institution">{{ entry.institution | escape }}</span>
           {% endif %}
+          {% if entry.period and entry.period != empty %}
+          <span class="career-period">{{ entry.period | escape }}</span>
+          {% endif %}
         </div>
       {% endfor %}
       </td>

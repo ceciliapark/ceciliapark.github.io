@@ -82,3 +82,6 @@ header .profile-bio { font-size: .88rem; line-height: 1.45; margin: 8px auto 0; 
 .cv-page .career-entry + .career-entry { margin-top: .7rem; }
 .cv-page .cv-detail > p:first-child { margin-top: 0; }
 .cv-page .cv-detail > p:last-child { margin-bottom: 0; }
+
+/* Header divider for the supplementary CV tables. */
+.cv-page table:not(.career-timeline) thead th { border-bottom: 1px solid rgba(127,127,127,.42); }

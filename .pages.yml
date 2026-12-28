@@ -106,6 +106,10 @@ content:
           - name: institution
             label: Institution (optional)
             type: string
+          - name: period
+            label: Full period (optional)
+            description: For example, 2023–2025. Leave blank for a qualification with only a single year.
+            type: string
       - name: experience
         label: Research & Clinical Experience
         description: Use the starting year for the timeline. Enter the complete date range separately when applicable.
