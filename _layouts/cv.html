@@ -3,6 +3,16 @@ layout: homepage
 ---
 <h1>Curriculum Vitae</h1>
 
+{% assign cv_download = site.data.cv_download %}
+{% if cv_download.file and cv_download.file != empty %}
+<div class="cv-download">
+  <a class="cv-download-link" href="{{ cv_download.file | relative_url | escape }}" download><i class="fas fa-download" aria-hidden="true"></i> Download my CV (PDF)</a>
+  {% if cv_download.updated and cv_download.updated != empty %}
+  <span class="cv-download-date">Last updated: {{ cv_download.updated | date: "%b %d, %Y" }}</span>
+  {% endif %}
+</div>
+{% endif %}
+
 {% assign cv = site.data.cv %}
 {% assign education_years = cv.education | map: "year" %}
 {% assign experience_years = cv.experience | map: "year" %}

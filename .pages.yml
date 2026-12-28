@@ -1,11 +1,20 @@
 # Visual editor configuration for Pages CMS.
 media:
-  input: assets/uploads
-  output: /assets/uploads
-  categories: [image]
-  extensions: [jpg, jpeg, png, webp, gif]
-  rename: safe
-  maxsize: 5MB
+  - name: images
+    label: Images
+    input: assets/uploads
+    output: /assets/uploads
+    categories: [image]
+    extensions: [jpg, jpeg, png, webp, gif]
+    rename: safe
+    maxsize: 5MB
+  - name: documents
+    label: CV documents
+    input: assets/documents
+    output: /assets/documents
+    extensions: [pdf]
+    rename: safe
+    maxsize: 10MB
 
 settings:
   content:
@@ -192,6 +201,26 @@ content:
         type: rich-text
         options:
           format: markdown
+  - name: cv_download
+    label: CV Download
+    type: file
+    path: _data/cv_download.json
+    operations: false
+    fields:
+      - name: file
+        label: Public CV (PDF)
+        description: Upload a CV prepared for public sharing. Do not include private personal information that you do not want on your website.
+        type: file
+        options:
+          media: documents
+          extensions: [pdf]
+          maxsize: 10MB
+      - name: updated
+        label: Last updated
+        type: date
+        default: ""
+        options:
+          format: yyyy-MM-dd
   - name: clinical
     label: Clinical Practice
     type: file
