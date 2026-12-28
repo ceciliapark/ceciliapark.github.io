@@ -1,0 +1,17 @@
+{% assign activity_groups = include.html | split: '<h2' %}
+{{ activity_groups | first }}
+{% if activity_groups.size > 1 %}
+<div class="activities-timeline">
+  {% for activity_group in activity_groups offset: 1 %}
+    {% assign group_parts = activity_group | split: '</h2>' %}
+    <div class="activity-year-group">
+      <div class="activity-year">
+        <h2{{ group_parts[0] }}</h2>
+      </div>
+      <div class="activity-content">
+        {{ group_parts[1] }}
+      </div>
+    </div>
+  {% endfor %}
+</div>
+{% endif %}

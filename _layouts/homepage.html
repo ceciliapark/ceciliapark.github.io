@@ -36,7 +36,7 @@
     <link rel="stylesheet" href="{{ '/assets/css/publications-no-dark-mode.css' | relative_url }}">
     {% endif %}
 
-    <link rel="stylesheet" href="{{ '/assets/css/profile-site.css' | relative_url }}?v=11">
+    <link rel="stylesheet" href="{{ '/assets/css/profile-site.css' | relative_url }}?v=12">
   </head>
   <body>
     <div class="wrapper">
@@ -118,7 +118,11 @@
           </div>
         </nav>
 
+      {% if page.url == '/activities.html' %}
+      {% include activities-timeline.html html=content %}
+      {% else %}
       {{ content }}
+      {% endif %}
 
       <br>
 
