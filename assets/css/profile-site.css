@@ -97,6 +97,10 @@ header .profile-bio { font-size: .88rem; line-height: 1.45; margin: 8px auto 0; 
 .activity-content > :last-child { margin-bottom: 0; }
 .activity-content figure { max-width: 100%; }
 .activity-content img { display: block; max-width: 100%; height: auto; }
+.activity-content img[data-photo-size="small"] { width: 25%; }
+.activity-content img[data-photo-size="medium"] { width: 50%; }
+.activity-content img[data-photo-size="large"] { width: 75%; }
+.activity-content img[data-photo-size="full"] { width: 100%; }
 .activity-year-group:last-child .activity-content, .activity-year-group:last-child .activity-year { padding-bottom: 0; }
 @media (max-width: 600px) {
   .activities-timeline { --activity-year-width: 5.4rem; margin-top: 1.4rem; }

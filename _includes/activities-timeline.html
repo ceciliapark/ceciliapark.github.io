@@ -1,4 +1,19 @@
-{% assign activity_groups = include.html | split: '<h2' %}
+{% assign activity_html = include.html %}
+{% assign resized_photo_paths = '' | split: ',' %}
+{% for photo in page.image_sizes %}
+  {% if photo.image != blank %}
+    {% if photo.size == 'small' or photo.size == 'medium' or photo.size == 'large' or photo.size == 'full' %}
+      {% assign photo_path = photo.image | relative_url | escape %}
+      {% unless resized_photo_paths contains photo_path %}
+        {% capture original_src %}src="{{ photo_path }}"{% endcapture %}
+        {% capture resized_src %}{{ original_src }} data-photo-size="{{ photo.size }}"{% endcapture %}
+        {% assign activity_html = activity_html | replace: original_src, resized_src %}
+        {% assign resized_photo_paths = resized_photo_paths | push: photo_path %}
+      {% endunless %}
+    {% endif %}
+  {% endif %}
+{% endfor %}
+{% assign activity_groups = activity_html | split: '<h2' %}
 {{ activity_groups | first }}
 {% if activity_groups.size > 1 %}
 <div class="activities-timeline">

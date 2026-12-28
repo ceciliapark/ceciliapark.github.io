@@ -410,6 +410,32 @@ content:
                 ### Activity title
 
                 Activity description.
+      - name: image_sizes
+        label: Photo sizes (optional)
+        description: Insert an image into the content above, then select that same uploaded image here to change its width on the public website. Leave this empty for the original size.
+        type: object
+        list:
+          collapsible:
+            collapsed: true
+            summary: "{size}"
+        fields:
+          - name: image
+            label: Photo
+            type: image
+            required: true
+            options:
+              media: images
+          - name: size
+            label: Display width
+            type: select
+            required: true
+            default: medium
+            options:
+              values:
+                - { value: small, label: "Small (25%)" }
+                - { value: medium, label: "Medium (50%)" }
+                - { value: large, label: "Large (75%)" }
+                - { value: full, label: "Full width (100%)" }
       - name: attachments
         label: Attachments (optional)
         description: Upload or select files to display as downloads below the page. All uploaded files are public; do not upload confidential or patient-identifiable materials.
