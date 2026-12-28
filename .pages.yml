@@ -325,6 +325,42 @@ content:
         type: rich-text
         options:
           format: markdown
+  - name: cv_credentials
+    label: Licenses & Certifications
+    type: file
+    path: _data/credentials.json
+    operations: false
+    fields:
+      - name: licenses
+        label: Licenses & Board Certification
+        type: object
+        list:
+          collapsible:
+            collapsed: true
+            summary: "{title}"
+        fields:
+          - name: title
+            label: License or qualification
+            type: string
+            required: true
+          - name: details
+            label: Issuer or year (optional)
+            type: string
+      - name: training
+        label: Specialized Training & Certificates
+        type: object
+        list:
+          collapsible:
+            collapsed: true
+            summary: "{title}"
+        fields:
+          - name: title
+            label: Course or certificate
+            type: string
+            required: true
+          - name: details
+            label: Level, issuer or year (optional)
+            type: string
   - name: cv_download
     label: CV Download
     type: file

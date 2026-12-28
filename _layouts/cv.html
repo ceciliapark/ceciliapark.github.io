@@ -70,6 +70,27 @@ layout: homepage
 </table>
 {% endunless %}
 
+{% assign credentials = site.data.credentials %}
+{% if credentials.licenses.size > 0 or credentials.training.size > 0 %}
+<h2>Licenses &amp; Certifications</h2>
+{% if credentials.licenses.size > 0 %}
+<h3>Licenses &amp; Board Certification</h3>
+<ul>
+  {% for entry in credentials.licenses %}
+  <li>{{ entry.title | escape }}{% if entry.details and entry.details != empty %} — {{ entry.details | escape }}{% endif %}</li>
+  {% endfor %}
+</ul>
+{% endif %}
+{% if credentials.training.size > 0 %}
+<h3>Specialized Training &amp; Certificates</h3>
+<ul>
+  {% for entry in credentials.training %}
+  <li>{{ entry.title | escape }}{% if entry.details and entry.details != empty %} — {{ entry.details | escape }}{% endif %}</li>
+  {% endfor %}
+</ul>
+{% endif %}
+{% endif %}
+
 {% assign sections = "honors,teaching,service" | split: "," %}
 {% for section in sections %}
   {% assign entries = cv[section] %}
