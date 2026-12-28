@@ -1,0 +1,124 @@
+{
+  "education": [
+    {
+      "year": 2026,
+      "title": "Board-certified specialist in Korean medicine neuropsychiatry",
+      "institution": ""
+    },
+    {
+      "year": 2025,
+      "title": "PhD in Korean Medicine Neuropsychiatry",
+      "institution": "Pusan National University"
+    },
+    {
+      "year": 2022,
+      "title": "Master of Korean Medicine",
+      "institution": "Pusan National University"
+    },
+    {
+      "year": 2022,
+      "title": "Doctor of Korean Medicine",
+      "institution": "Pusan National University"
+    },
+    {
+      "year": 2022,
+      "title": "Korean medical license (Doctor of Korean Medicine)",
+      "institution": ""
+    }
+  ],
+  "experience": [
+    {
+      "year": 2025,
+      "title": "Principal Investigator",
+      "details": "Nationwide study of mental health and working conditions among Korean medicine trainees",
+      "period": "Dec 2025–present"
+    },
+    {
+      "year": 2023,
+      "title": "Clinical Researcher and Resident",
+      "details": "Department of Neuropsychiatry, Pusan National University Korean Medicine Hospital",
+      "period": "2023–2026"
+    },
+    {
+      "year": 2022,
+      "title": "Medical Intern",
+      "details": "Pusan National University Korean Medicine Hospital",
+      "period": "2022–2023"
+    },
+    {
+      "year": 2018,
+      "title": "Undergraduate Researcher & Research Assistant",
+      "details": "Department of Pharmacology, Pusan National University",
+      "period": "2018–2022"
+    },
+    {
+      "year": 2015,
+      "title": "External Undergraduate Research Assistant",
+      "details": "UCLA BioGames project",
+      "period": ""
+    }
+  ],
+  "honors": [
+    {
+      "date": "2026",
+      "details": "**Grand Prize for Excellence in Scientific Communication**, NCKM Research Fellows Program, National Institute for Korean Medicine Development (NIKOM)"
+    },
+    {
+      "date": "2022",
+      "details": "**Outstanding Staff Recognition for Patient Identification (Q3)**, Pusan National University Korean Medicine Hospital. [Hospital announcement](https://www.pnukh.or.kr/pnukh/patient/outstanding-staff.do?mode=ctList&srYear=2022&srSearchKey=article_title&srSearchVal=)"
+    },
+    {
+      "date": "2021",
+      "details": "**Grand Prize, KIOM Talk-Talk Undergraduate Communicator Program**, Korea Institute of Oriental Medicine (team award). [News coverage](https://www.akomnews.com/bbs/board.php?bo_table=news&wr_id=47006)"
+    },
+    {
+      "date": "2016–2021",
+      "details": "Academic Excellence Scholarship, Pusan National University (11 awards)"
+    },
+    {
+      "date": "2015",
+      "details": "Academic Excellence Scholarship, Gukhanui Development Foundation"
+    }
+  ],
+  "teaching": [
+    {
+      "date": "Nov 2025",
+      "details": "Clinical Skills Instructor, Basic Clinical Skills in Korean Medicine Home Care workshop"
+    },
+    {
+      "date": "2023–2025",
+      "details": "Clinical teaching and supervision of junior residents and students"
+    },
+    {
+      "date": "2023–2025",
+      "details": "Undergraduate research mentoring, literature review and evidence synthesis"
+    }
+  ],
+  "service": [
+    {
+      "date": "Dec 2026",
+      "details": "Ad hoc Reviewer, *International Journal of General Medicine*"
+    },
+    {
+      "date": "Jun 2026–present",
+      "details": "Editorial Board Member, *On Board*, Korean Medicine Information Cooperative"
+    },
+    {
+      "date": "Sep–Dec 2026",
+      "details": "NCKM Research Fellows Program"
+    },
+    {
+      "date": "Oct 2024–Oct 2025",
+      "details": "Director of Internal Affairs, Korean Medicine Resident Intern Association"
+    },
+    {
+      "date": "2021",
+      "details": "Undergraduate Science Communicator and team lead, KIOM Talk-Talk"
+    },
+    {
+      "date": "2021",
+      "details": "Content Team Intern, Medistream (Integration Co., Ltd.)"
+    }
+  ],
+  "skills": "Clinical trial design and implementation; longitudinal analysis in R; clinical data validation; actigraphy; home sleep apnea testing; quantitative EEG; heart rate variability; systematic reviews and GRADE."
+}

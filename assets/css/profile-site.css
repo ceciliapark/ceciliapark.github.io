@@ -77,3 +77,8 @@ header .profile-bio { font-size: .88rem; line-height: 1.45; margin: 8px auto 0; 
   .cv-page .career-timeline tbody .career-year span { padding: .2rem .24rem; }
   .cv-page .career-timeline tbody tr:not(:last-child) .career-year::after { top: 2.35rem; bottom: -.35rem; }
 }
+
+/* Keep repeated same-year entries distinct and Markdown table cells compact. */
+.cv-page .career-entry + .career-entry { margin-top: .7rem; }
+.cv-page .cv-detail > p:first-child { margin-top: 0; }
+.cv-page .cv-detail > p:last-child { margin-bottom: 0; }

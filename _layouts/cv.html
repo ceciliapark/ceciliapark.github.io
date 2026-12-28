@@ -1,0 +1,90 @@
+---
+layout: homepage
+---
+<h1>Curriculum Vitae</h1>
+
+{% assign cv = site.data.cv %}
+{% assign education_years = cv.education | map: "year" %}
+{% assign experience_years = cv.experience | map: "year" %}
+{% assign years = education_years | concat: experience_years | uniq | sort | reverse %}
+
+{% unless years == empty %}
+<table class="career-timeline" aria-label="Education, research and clinical career timeline">
+  <colgroup>
+    <col class="career-side">
+    <col class="career-axis">
+    <col class="career-side">
+  </colgroup>
+  <thead>
+    <tr>
+      <th class="career-education" scope="col">Education &amp; Qualifications</th>
+      <th class="career-year" scope="col">Year</th>
+      <th class="career-experience" scope="col">Research &amp; Clinical Experience</th>
+    </tr>
+  </thead>
+  <tbody>
+  {% for year in years %}
+    {% assign education_items = cv.education | where: "year", year %}
+    {% assign experience_items = cv.experience | where: "year", year %}
+    <tr>
+      <td class="career-education">
+      {% for entry in education_items %}
+        <div class="career-entry">
+          <strong>{{ entry.title | escape }}</strong>
+          {% if entry.institution and entry.institution != empty %}
+          <span class="career-institution">{{ entry.institution | escape }}</span>
+          {% endif %}
+        </div>
+      {% endfor %}
+      </td>
+      <td class="career-year"><span>{{ year }}</span></td>
+      <td class="career-experience">
+      {% for entry in experience_items %}
+        <div class="career-entry">
+          <strong>{{ entry.title | escape }}</strong>
+          {% if entry.details and entry.details != empty %}
+          <span class="career-institution">{{ entry.details | escape }}</span>
+          {% endif %}
+          {% if entry.period and entry.period != empty %}
+          <span class="career-period">{{ entry.period | escape }}</span>
+          {% endif %}
+        </div>
+      {% endfor %}
+      </td>
+    </tr>
+  {% endfor %}
+  </tbody>
+</table>
+{% endunless %}
+
+{% assign sections = "honors,teaching,service" | split: "," %}
+{% for section in sections %}
+  {% assign entries = cv[section] %}
+  {% if entries and entries != empty %}
+    {% case section %}
+    {% when "honors" %}<h2>Honors and awards</h2>
+    {% when "teaching" %}<h2>Teaching and mentoring</h2>
+    {% when "service" %}<h2>Scientific communication and professional service</h2>
+    {% endcase %}
+    <table>
+      <thead>
+        <tr><th scope="col">Year</th><th scope="col">Details</th></tr>
+      </thead>
+      <tbody>
+      {% for entry in entries %}
+        <tr>
+          <td>{{ entry.date | escape }}</td>
+          <td class="cv-detail">{{ entry.details | markdownify }}</td>
+        </tr>
+      {% endfor %}
+      </tbody>
+    </table>
+  {% endif %}
+{% endfor %}
+
+{% if cv.skills and cv.skills != empty %}
+<h2>Research skills</h2>
+{{ cv.skills | markdownify }}
+{% endif %}
+
+<p><a href="{{ '/research.html' | relative_url }}">Research projects</a> · <a href="{{ '/publications.html' | relative_url }}">Publications</a> · <a href="{{ '/activities.html' | relative_url }}">Activities and media</a></p>

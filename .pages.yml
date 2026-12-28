@@ -83,11 +83,108 @@ content:
   - name: cv
     label: CV
     type: file
-    path: cv.md
+    path: _data/cv.json
     operations: false
     fields:
-      - name: body
-        label: Page content
+      - name: education
+        label: Education & Qualifications
+        description: Add or edit qualifications. Entries with the same year appear together on the left side of the timeline.
+        type: object
+        list:
+          collapsible:
+            collapsed: true
+            summary: "{year} · {title}"
+        fields:
+          - name: year
+            label: Year
+            type: number
+            required: true
+          - name: title
+            label: Degree or qualification
+            type: string
+            required: true
+          - name: institution
+            label: Institution (optional)
+            type: string
+      - name: experience
+        label: Research & Clinical Experience
+        description: Use the starting year for the timeline. Enter the complete date range separately when applicable.
+        type: object
+        list:
+          collapsible:
+            collapsed: true
+            summary: "{year} · {title}"
+        fields:
+          - name: year
+            label: Start year
+            type: number
+            required: true
+          - name: title
+            label: Position or role
+            type: string
+            required: true
+          - name: details
+            label: Institution or project details
+            type: text
+          - name: period
+            label: Full period (optional)
+            type: string
+      - name: honors
+        label: Honors and awards
+        type: object
+        list:
+          collapsible:
+            collapsed: true
+            summary: "{date}"
+        fields:
+          - name: date
+            label: Year or period
+            type: string
+            required: true
+          - name: details
+            label: Details
+            type: rich-text
+            required: true
+            options:
+              format: markdown
+      - name: teaching
+        label: Teaching and mentoring
+        type: object
+        list:
+          collapsible:
+            collapsed: true
+            summary: "{date}"
+        fields:
+          - name: date
+            label: Year or period
+            type: string
+            required: true
+          - name: details
+            label: Details
+            type: rich-text
+            required: true
+            options:
+              format: markdown
+      - name: service
+        label: Scientific communication and professional service
+        type: object
+        list:
+          collapsible:
+            collapsed: true
+            summary: "{date}"
+        fields:
+          - name: date
+            label: Year or period
+            type: string
+            required: true
+          - name: details
+            label: Details
+            type: rich-text
+            required: true
+            options:
+              format: markdown
+      - name: skills
+        label: Research skills
         type: rich-text
         options:
           format: markdown
