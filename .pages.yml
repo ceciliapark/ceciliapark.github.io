@@ -212,9 +212,12 @@ content:
       - name: body
         label: Activities and media content
         description: Use ## for years and ### for activity titles. Edit the text, images and links below each title. The timeline layout is applied automatically.
-        type: code
+        type: rich-text
         options:
           format: markdown
+          preserve:
+            - { start: '{{', end: '}}' }
+            - { start: '{%', end: '%}' }
   - name: profile
     label: Profile and Social Links
     type: file
