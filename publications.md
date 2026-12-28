@@ -22,7 +22,7 @@ An asterisk (\*) indicates equal contribution as co-first authors.
 - Lim SW, Park OR, **Park SH**, Choi SY, Kim BK, Lim JH. (2024). A Systematic Review of Traditional Herbal Medicine Treatments for Metabolic Syndrome in Patients Receiving Antipsychotic Drugs. *Journal of Oriental Neuropsychiatry*. [DOI](https://doi.org/10.7231/JON.2024.35.1.069)
 - Cho JH, **Park SH**, Kim BK, Lim JH. (2024). Thread-Embedding Therapy for Depression, Anxiety, and Dementia: A Systematic Review. *Journal of Oriental Neuropsychiatry*. [DOI](https://doi.org/10.7231/JON.2024.35.1.037)
 - **Park SH**, Cho JH, Kim BK, Lim JH. (2023). Current Research Trends of Traditional Herbal Medicine for Alcohol Use Disorder. *Journal of Oriental Neuropsychiatry*. [DOI](https://doi.org/10.7231/JON.2023.34.4.385)
-- Choi MR, Lee JH, **Park SH**, Kim BK, Lim JH. (2023). Research Trends in Using Korean Traditional Herbal Medicine for Dementia on the Improvement of Cognitive Function and Changes in Gut Microbiota. *Journal of Oriental Neuropsychiatry*. [DOI](https://doi.org/10.7231/JON.2023.34.3.275) 
+- Choi MR, Lee JH, **Park SH**, Kim BK, Lim JH. (2023). Research Trends in Using Korean Traditional Herbal Medicine for Dementia on the Improvement of Cognitive Function and Changes in Gut Microbiota. *Journal of Oriental Neuropsychiatry*. [DOI](https://doi.org/10.7231/JON.2023.34.3.275)
 
 ## Network Pharmacology
 
@@ -32,5 +32,3 @@ An asterisk (\*) indicates equal contribution as co-first authors.
 
 - **Park SH**, Suh JW, Choi SY, Kim BK, Choi MJ, Lim JH. (2025). Drinking and Treatment Experiences and Perceptions of Korean Medicine among Problem Drinkers in Korea: A Survey Study. *International Scientific Acupuncture and Medicine Symposium 2025*.
 - **Park SH**, Lim JH, Cho JH, Kim BK. (2024). Hominis Placenta Pharmacopuncture for Treating Insomnia Disorder: Randomized Placebo Controlled, Assessor Single-Blinded, Pilot Study. *Journal of Sleep Research*. [DOI](https://doi.org/10.1111/jsr.14291)
-
-\[Google Scholar\]({{ site.google\_scholar }}) · \[ORCID\]({{ site.orcid }})
