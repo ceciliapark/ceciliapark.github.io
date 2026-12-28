@@ -20,7 +20,7 @@ Wrote accessible articles introducing research findings through the National Cle
 
 ### Editorial Board Member — Korean Medicine Information Cooperative
 
-- Editorial Board Member, *On Board*, Korean Medicine Information Cooperative (since September 2026).
+Editorial Board Member, *On Board*, Korean Medicine Information Cooperative (since June 2026).
 
 ## 2025
 
