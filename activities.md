@@ -2,6 +2,7 @@
 layout: homepage
 title: Activities & Media
 permalink: /activities.html
+image_sizes: []
 attachments: []
 related_links: []
 ---
@@ -15,13 +16,9 @@ Selected professional activities, awards, public engagement, and media coverage.
 
 **Grand Prize for Excellence in Scientific Communication** — National Institute for Korean Medicine Development (NIKOM)
 
-![image.png](/assets/uploads/image.png)
-
 Wrote accessible articles introducing research findings through the National Clearinghouse for Korean Medicine (NCKM). Selected for the top content award in December 2026.
 
 ### Editorial Board Member — Korean Medicine Information Cooperative
-
-![image.png](/assets/uploads/image-1.png)
 
 - Editorial Board Member, *On Board*, Korean Medicine Information Cooperative (since September 2026).
 
@@ -45,17 +42,17 @@ Workshop photographs, Hanui Newspaper (November 18, 2025). I am the instructor i
 
 **Outstanding Staff Recognition for Patient Identification, Q3 2022** — Pusan National University Korean Medicine Hospital
 
-Recognized for patient identification practices during my medical internship.
+Recognized for patient identification practices during medical internship.
 
 [Official hospital announcement (Korean)](https://www.pnukh.or.kr/pnukh/patient/outstanding-staff.do?mode=ctList&srYear=2022&srSearchKey=article_title&srSearchVal=)
 
 ## 2021
 
-### Grand Prize — KIOM Talk-Talk Undergraduate Communicator Program
+### Science communication — KIOM Talk-Talk Undergraduate Communicator Program
 
-November 24, 2021 · Korea Institute of Oriental Medicine (KIOM)
+Grand Prize for Excellence in Scientific Communication — Korea Institute of Oriental Medicine (KIOM)
 
-As team lead of Gangnam The Hill (강남더힐), I worked with Tae-wook Lee to develop accessible Korean- and English-language science communication materials, including research infographics, original illustrations, and videos. Our team received the program's Grand Prize.
+As team lead of Gangnam The Hill (강남더힐), I worked with Tae-wook Lee to develop accessible Korean- and English-language science communication materials, including research infographics, original illustrations, and videos.
 
 ![KIOM's announcement graphic for the 2021 undergraduate communicator awards]({{ '/assets/img/kiom-talk-talk-2021.webp' | relative_url }})
 
