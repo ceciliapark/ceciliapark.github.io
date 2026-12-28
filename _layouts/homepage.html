@@ -36,7 +36,7 @@
     <link rel="stylesheet" href="{{ '/assets/css/publications-no-dark-mode.css' | relative_url }}">
     {% endif %}
 
-    <link rel="stylesheet" href="{{ '/assets/css/profile-site.css' | relative_url }}?v=4">
+    <link rel="stylesheet" href="{{ '/assets/css/profile-site.css' | relative_url }}?v=5">
   </head>
   <body>
     <div class="wrapper">
@@ -92,7 +92,7 @@
         <br>
 
       </header>
-      <section>
+      <section{% if page.url == '/cv.html' %} class="cv-page"{% endif %}>
         <nav class="profile-nav" aria-label="Main navigation">
           <div class="main-nav">
           <a href="{{ '/' | relative_url }}"{% if page.url == '/' %} aria-current="page"{% endif %}>About</a>

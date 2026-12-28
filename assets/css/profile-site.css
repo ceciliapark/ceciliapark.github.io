@@ -18,8 +18,9 @@ header .profile-bio { font-size: .88rem; line-height: 1.45; margin: 8px auto 0; 
 @media (prefers-color-scheme: dark) { .blog-menu[open] .category-nav { background: #202124; } .blog-menu summary { color: #60a8d8; } }
 .profile-links { display: flex; flex-wrap: wrap; justify-content: center; align-items: center; gap: 3px; }
 .profile-links a { margin: 0 !important; width: 2.1rem; height: 2.1rem; line-height: 2.1rem; }
-.profile-links .naver-icon { display: inline-flex; align-items: center; justify-content: center; width: 1.2em; height: 1.2em; line-height: 1; font-weight: 900; font-size: .94em; border-radius: 3px; background: #03c75a; color: white; }
-.profile-links .fa-orcid { color: #a6ce39; }
+.profile-links .naver-icon { display: inline-flex; align-items: center; justify-content: center; width: 1.2em; height: 1.2em; line-height: 1; font-weight: 900; font-size: .94em; border-radius: 3px; background: #000; color: #fff; }
+.profile-links .fa-orcid { color: inherit; }
+@media (prefers-color-scheme: dark) { .profile-links .naver-icon { background: #e8e8e8; color: #161616; } }
 
 .post-meta { opacity: .72; font-size: .86rem; margin: -8px 0 22px; }
 .post-list { list-style: none; padding-left: 0; }
@@ -39,3 +40,15 @@ header .profile-bio { font-size: .88rem; line-height: 1.45; margin: 8px auto 0; 
 .analytics-actions button:hover { background: #80808018; }
 .analytics-settings { padding: 0; border: 0; background: transparent; color: inherit; text-decoration: underline; font: inherit; cursor: pointer; }
 @media(prefers-color-scheme: dark) { .analytics-consent { background: #202124; color: #e5e7eb; border-color: #53585e; } .analytics-consent a { color: #8bc4ef; } }
+
+/* CV: aligned dates and details with a single vertical divider. */
+.cv-page table { width: 100%; table-layout: fixed; border-collapse: collapse; border: 0; margin: 0 0 1.5rem; }
+.cv-page table tr { background: transparent; border: 0; }
+.cv-page table th, .cv-page table td { padding: .55rem .8rem; text-align: left; vertical-align: top; border: 0; background: transparent; }
+.cv-page table th { font-size: .86em; font-weight: 600; }
+.cv-page table th:first-child, .cv-page table td:first-child { width: 26%; padding-left: 0; border-right: 1px solid rgba(127,127,127,.42); font-variant-numeric: tabular-nums; overflow-wrap: break-word; }
+.cv-page table th:last-child, .cv-page table td:last-child { padding-right: 0; }
+@media (max-width: 480px) {
+  .cv-page table th:first-child, .cv-page table td:first-child { width: 31%; }
+  .cv-page table th, .cv-page table td { padding: .5rem .55rem; }
+}
