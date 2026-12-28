@@ -2,9 +2,10 @@
 layout: homepage
 title: Activities & Media
 permalink: /activities.html
+attachments: []
+related_links: []
 ---
-
-# Activities & Media
+# Activities &amp; Media
 
 Selected professional activities, awards, public engagement, and media coverage.
 
@@ -14,12 +15,15 @@ Selected professional activities, awards, public engagement, and media coverage.
 
 **Grand Prize for Excellence in Scientific Communication** — National Institute for Korean Medicine Development (NIKOM)
 
+![image.png](/assets/uploads/image.png)
+
 Wrote accessible articles introducing research findings through the National Clearinghouse for Korean Medicine (NCKM). Selected for the top content award in December 2026.
 
-### Editorial and peer review
+### Editorial Board Member — Korean Medicine Information Cooperative
+
+![image.png](/assets/uploads/image-1.png)
 
 - Editorial Board Member, *On Board*, Korean Medicine Information Cooperative (since September 2026).
-- Ad hoc Reviewer, *International Journal of General Medicine* (December 2026).
 
 ## 2025
 
@@ -29,10 +33,9 @@ November 9, 2025 · Daejeon, Republic of Korea
 
 Led a hands-on clinical skills session at the Basic Clinical Skills in Korean Medicine Home Care workshop, jointly organized by the Korean Society of Korean Medicine Home Care and the Daejeon Metropolitan City Branch of the Association of Korean Medicine. Approximately 50 practitioners attended the workshop.
 
-<figure style="margin:1em 0;">
-  <img src="{{ '/assets/img/home-care-workshop-2025.webp' | relative_url }}" alt="Four photographs of hands-on clinical skills training at the 2025 home-based care workshop" loading="lazy" style="width:100%;height:auto;border-radius:5px;">
-  <figcaption style="font-size:.85em;opacity:.8;">Workshop photographs, Hanui Newspaper (November 18, 2025). I am the instructor in navy scrubs in the lower-right photograph.</figcaption>
-</figure>
+![Four photographs of hands-on clinical skills training at the 2025 home-based care workshop]({{ '/assets/img/home-care-workshop-2025.webp' | relative_url }})
+
+Workshop photographs, Hanui Newspaper (November 18, 2025). I am the instructor in navy scrubs in the lower-right photograph.
 
 [Read the workshop report (Korean)](https://www.akomnews.com/bbs/board.php?bo_table=news&wr_id=65294)
 
@@ -54,10 +57,9 @@ November 24, 2021 · Korea Institute of Oriental Medicine (KIOM)
 
 As team lead of Gangnam The Hill (강남더힐), I worked with Tae-wook Lee to develop accessible Korean- and English-language science communication materials, including research infographics, original illustrations, and videos. Our team received the program's Grand Prize.
 
-<figure style="margin:1em 0;">
-  <img src="{{ '/assets/img/kiom-talk-talk-2021.webp' | relative_url }}" alt="KIOM's announcement graphic for the 2021 undergraduate communicator awards" loading="lazy" style="width:100%;max-width:480px;height:auto;border-radius:5px;">
-  <figcaption style="font-size:.85em;opacity:.8;">Award announcement graphic, Korea Institute of Oriental Medicine.</figcaption>
-</figure>
+![KIOM's announcement graphic for the 2021 undergraduate communicator awards]({{ '/assets/img/kiom-talk-talk-2021.webp' | relative_url }})
+
+Award announcement graphic, Korea Institute of Oriental Medicine.
 
 - [Award coverage — Hanui Newspaper, November 25, 2021 (Korean)](https://www.akomnews.com/bbs/board.php?bo_table=news&wr_id=47006)
 - [Interview on communicating Korean medicine research to non-specialists — Hanui Newspaper, December 16, 2021 (Korean)](https://www.akomnews.com/bbs/board.php?bo_table=news&wr_id=47263)
