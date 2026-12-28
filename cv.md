@@ -5,24 +5,80 @@ permalink: /cv.html
 ---
 # Curriculum Vitae
 
-## Education and qualifications
-
-| Year | Details |
-| --- | --- |
-| 2025 | **PhD in Korean Medicine Neuropsychiatry**, Pusan National University |
-| 2026 | **Board-certified specialist in Korean medicine neuropsychiatry** |
-| 2022 | **Doctor of Korean Medicine and Master of Korean Medicine**, Pusan National University |
-| 2022 | Korean medical license (Doctor of Korean Medicine) |
-
-## Research and clinical experience
-
-| Year | Details |
-| --- | --- |
-| Dec 2025–present | **Principal Investigator**, nationwide study of mental health and working conditions among Korean medicine trainees |
-| 2023–2026 | **Clinical Researcher and Resident**, Department of Neuropsychiatry, Pusan National University Korean Medicine Hospital |
-| 2022–2023 | **Medical Intern**, Pusan National University Korean Medicine Hospital |
-| 2018–2022 | **Undergraduate Researcher &amp; Research Assistant**, Department of Pharmacology, Pusan National University |
-| 2015 | **External Undergraduate Research Assistant**, UCLA BioGames project |
+<table class="career-timeline" aria-label="Education, research and clinical career timeline">
+  <colgroup>
+    <col class="career-side">
+    <col class="career-axis">
+    <col class="career-side">
+  </colgroup>
+  <thead>
+    <tr>
+      <th class="career-education" scope="col">Education &amp; Qualifications</th>
+      <th class="career-year" scope="col">Year</th>
+      <th class="career-experience" scope="col">Research &amp; Clinical Experience</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td class="career-education">
+        <strong>Board-certified specialist in Korean medicine neuropsychiatry</strong>
+      </td>
+      <td class="career-year"><span>2026</span></td>
+      <td class="career-experience"></td>
+    </tr>
+    <tr>
+      <td class="career-education">
+        <strong>PhD in Korean Medicine Neuropsychiatry</strong>
+        <span class="career-institution">Pusan National University</span>
+      </td>
+      <td class="career-year"><span>2025</span></td>
+      <td class="career-experience">
+        <strong>Principal Investigator</strong>
+        <span class="career-institution">Nationwide study of mental health and working conditions among Korean medicine trainees</span>
+        <span class="career-period">Dec 2025–present</span>
+      </td>
+    </tr>
+    <tr>
+      <td class="career-education"></td>
+      <td class="career-year"><span>2023</span></td>
+      <td class="career-experience">
+        <strong>Clinical Researcher and Resident</strong>
+        <span class="career-institution">Department of Neuropsychiatry, Pusan National University Korean Medicine Hospital</span>
+        <span class="career-period">2023–2026</span>
+      </td>
+    </tr>
+    <tr>
+      <td class="career-education">
+        <strong>Doctor of Korean Medicine and Master of Korean Medicine</strong>
+        <span class="career-institution">Pusan National University</span>
+        <span class="career-additional">Korean medical license (Doctor of Korean Medicine)</span>
+      </td>
+      <td class="career-year"><span>2022</span></td>
+      <td class="career-experience">
+        <strong>Medical Intern</strong>
+        <span class="career-institution">Pusan National University Korean Medicine Hospital</span>
+        <span class="career-period">2022–2023</span>
+      </td>
+    </tr>
+    <tr>
+      <td class="career-education"></td>
+      <td class="career-year"><span>2018</span></td>
+      <td class="career-experience">
+        <strong>Undergraduate Researcher &amp; Research Assistant</strong>
+        <span class="career-institution">Department of Pharmacology, Pusan National University</span>
+        <span class="career-period">2018–2022</span>
+      </td>
+    </tr>
+    <tr>
+      <td class="career-education"></td>
+      <td class="career-year"><span>2015</span></td>
+      <td class="career-experience">
+        <strong>External Undergraduate Research Assistant</strong>
+        <span class="career-institution">UCLA BioGames project</span>
+      </td>
+    </tr>
+  </tbody>
+</table>
 
 ## Honors and awards
 
