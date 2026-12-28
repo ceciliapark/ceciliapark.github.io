@@ -18,9 +18,8 @@ header .profile-bio { font-size: .88rem; line-height: 1.45; margin: 8px auto 0; 
 @media (prefers-color-scheme: dark) { .blog-menu[open] .category-nav { background: #202124; } .blog-menu summary { color: #60a8d8; } }
 .profile-links { display: flex; flex-wrap: wrap; justify-content: center; align-items: center; gap: 3px; }
 .profile-links a { margin: 0 !important; width: 2.1rem; height: 2.1rem; line-height: 2.1rem; }
-.profile-links .naver-icon { display: inline-block; width: 1.23em; height: 1.23em; object-fit: contain; vertical-align: -.17em; filter: grayscale(1) brightness(.6); }
+.profile-links .naver-icon { display: inline-block; width: 1.23em; height: 1.23em; vertical-align: -.17em; background-color: currentColor; -webkit-mask: url("../img/naver-blog-symbol.png") center / contain no-repeat; mask: url("../img/naver-blog-symbol.png") center / contain no-repeat; mask-mode: alpha; }
 .profile-links .fa-orcid { color: inherit; }
-@media (prefers-color-scheme: dark) { .profile-links .naver-icon { filter: grayscale(1) brightness(.6) invert(1); } }
 
 .post-meta { opacity: .72; font-size: .86rem; margin: -8px 0 22px; }
 .post-list { list-style: none; padding-left: 0; }
