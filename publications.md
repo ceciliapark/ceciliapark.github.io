@@ -24,7 +24,7 @@ An asterisk (\*) indicates equal contribution as co-first authors.
 - **Park SH**, Cho JH, Kim BK, Lim JH. (2023). Current Research Trends of Traditional Herbal Medicine for Alcohol Use Disorder. *Journal of Oriental Neuropsychiatry*. [DOI](https://doi.org/10.7231/JON.2023.34.4.385)
 - Choi MR, Lee JH, **Park SH**, Kim BK, Lim JH. (2023). Research Trends in Using Korean Traditional Herbal Medicine for Dementia on the Improvement of Cognitive Function and Changes in Gut Microbiota. *Journal of Oriental Neuropsychiatry*. [DOI](https://doi.org/10.7231/JON.2023.34.3.275)
 
-## Network Pharmacology
+### Network Pharmacology
 
 - **Park SH**, Lee BH, Jin MH, Cho SI. (2020). Comparison of Network Pharmacology Based Analysis on White Ginseng and Red Ginseng. *Herbal Formula Science*. [DOI](https://doi.org/10.14374/HFS.2020.28.3.243)
 
